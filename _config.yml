@@ -145,6 +145,14 @@ exclude:
     - package.json
     - package-lock.json
     - .markdownlint.jsonc
+    # 开发期文档、设计稿与调试页（不应上线）
+    - docs/
+    - preview_designs/
+    - CODE_STYLE_OPTIONS.md
+    - DEPLOY_NOTES.md
+    - debug-copy-buttons.html
+    - test-copy-debug.html
+    - test-code-style.html
 plugins:
     - jekyll-github-metadata
     - rouge
