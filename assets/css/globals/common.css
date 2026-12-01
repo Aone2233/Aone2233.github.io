@@ -220,11 +220,11 @@
 }
 
 .markdown-body>:first-child {
-    margin-top: 0!important
+    margin-top: 0
 }
 
 .markdown-body>:last-child {
-    margin-bottom: 0!important
+    margin-bottom: 0
 }
 
 .markdown-body a:not([href]) {
@@ -509,22 +509,22 @@
     padding: 0 2px 0 2px;
     margin: 0;
     font-size: 100%;
-    background-color: rgba(45, 45, 45, 0.8) !important;
-    color: #f92672 !important;
+    background-color: rgba(45, 45, 45, 0.8);
+    color: #f92672;
     -webkit-border-radius: 4px;
     border-radius: 4px;
-    border: none !important;
+    border: none;
 }
 
 /* 特殊处理代码块内的代码元素 */
 .markdown-body .highlight code,
 .markdown-body .highlight pre code,
 .markdown-body pre code {
-    background-color: transparent !important;
-    background: transparent !important;
-    color: #d4d4d4 !important;
-    border: none !important;
-    padding: 0 !important;
+    background-color: transparent;
+    background: transparent;
+    color: #d4d4d4;
+    border: none;
+    padding: 0;
 }
 
 .markdown-body code br,.markdown-body tt br {
@@ -554,11 +554,11 @@
     overflow: auto;
     font-size: 85%;
     line-height: 1.45;
-    background-color: #1e1e1e !important;
-    color: #d4d4d4 !important;
-    border-radius: 8px !important;
-    border: 1px solid #333 !important;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3) !important;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border-radius: 8px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 
 .markdown-body .highlight pre {
@@ -569,13 +569,13 @@
 /* 隐藏内层pre.highlight的代码块样式，避免双重渲染 */
 /* 当pre元素本身有highlight类时，隐藏其代码块样式 */
 pre.highlight {
-    background-color: transparent !important;
-    background: transparent !important;
-    border: none !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    padding: 0 !important;
-    margin: 0 !important;
+    background-color: transparent;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
 }
 
 .markdown-body pre {
@@ -698,13 +698,13 @@ pre.highlight {
 }
 
 pre {
-    border: 1px solid #333 !important;
-    background-color: #1e1e1e !important;
-    color: #d4d4d4 !important;
-    border-radius: 8px !important;
-    font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace !important;
-    font-size: 14px !important;
-    line-height: 1.5 !important;
+    border: 1px solid #333;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border-radius: 8px;
+    font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
 /* 修复Rouge代码高亮器的所有span标签问题 */
@@ -712,15 +712,15 @@ pre {
 .markdown-body .highlight code span,
 pre code span,
 code span {
-    display: inline !important;
-    white-space: normal !important;
-    font-size: inherit !important;
-    line-height: inherit !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    vertical-align: baseline !important;
+    display: inline;
+    white-space: normal;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    vertical-align: baseline;
 }
 
 /* 特别处理.w span标签 */
@@ -728,28 +728,28 @@ code span {
 .markdown-body .highlight .w,
 pre .w,
 code .w {
-    display: inline !important;
-    white-space: normal !important;
-    font-size: inherit !important;
-    line-height: inherit !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    vertical-align: baseline !important;
+    display: inline;
+    white-space: normal;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    vertical-align: baseline;
 }
 
 /* 确保代码块中的空格和换行正确显示 */
 .highlight pre,
 .markdown-body .highlight pre,
 .markdown-body pre {
-    white-space: pre !important;
-    word-spacing: normal !important;
-    letter-spacing: normal !important;
-    word-break: normal !important;
-    overflow-wrap: normal !important;
+    white-space: pre;
+    word-spacing: normal;
+    letter-spacing: normal;
+    word-break: normal;
+    overflow-wrap: normal;
     word-wrap: normal !important;
-    font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace !important;
+    font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 }
 
 /* 移除.w span标签中的换行符 */
@@ -757,15 +757,15 @@ code .w {
 .markdown-body .highlight .w,
 pre .w,
 code .w {
-    display: inline !important;
-    white-space: normal !important;
-    font-size: inherit !important;
-    line-height: inherit !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    vertical-align: baseline !important;
+    display: inline;
+    white-space: normal;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    vertical-align: baseline;
 }
 
 /* 确保其他span标签不引入额外换行 */
@@ -773,15 +773,15 @@ code .w {
 .markdown-body .highlight code span:not(.w),
 pre code span:not(.w),
 code span:not(.w) {
-    display: inline !important;
+    display: inline;
     white-space: normal !important;
-    font-size: inherit !important;
-    line-height: inherit !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    vertical-align: baseline !important;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    vertical-align: baseline;
 }
 
 /* 移除代码块中不必要的伪元素换行 */
@@ -791,45 +791,45 @@ pre code:after,
 .highlight pre code:before,
 .markdown-body pre code:before,
 pre code:before {
-    content: none !important;
-    display: none !important;
+    content: none;
+    display: none;
 }
 
 /* VS Code Dark+ 语法高亮颜色 */
 .highlight .c, .highlight .c1, .highlight .cm, .highlight .cp { 
-    color: #6A9955 !important; 
+    color: #6A9955; 
     font-style: italic; 
 }
 .highlight .s, .highlight .s1, .highlight .s2, .highlight .se, .highlight .sh, .highlight .si { 
-    color: #CE9178 !important; 
+    color: #CE9178; 
 }
 .highlight .k, .highlight .kd, .highlight .kn, .highlight .kr, .highlight .kt { 
-    color: #569CD6 !important; 
+    color: #569CD6; 
 }
 .highlight .nf { 
-    color: #DCDCAA !important; 
+    color: #DCDCAA; 
 }
 .highlight .n, .highlight .nb, .highlight .nx, .highlight .na, .highlight .nc, .highlight .nd, .highlight .ne, .highlight .ni, .highlight .nl, .highlight .nn, .highlight .no, .highlight .nt, .highlight .nv { 
-    color: #9CDCFE !important; 
+    color: #9CDCFE; 
 }
 .highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .mo { 
-    color: #B5CEA8 !important; 
+    color: #B5CEA8; 
 }
 .highlight .gp { 
     color: #4EC9B0 !important; 
     font-weight: bold; 
 }
 .highlight .o, .highlight .ow, .highlight .p { 
-    color: #d4d4d4 !important; 
+    color: #d4d4d4; 
 }
 .highlight .err { 
-    color: #f92672 !important; 
-    background-color: transparent !important; 
+    color: #f92672; 
+    background-color: transparent; 
 }
 
 /* 代码块容器样式 */
 .highlight {
-    position: relative !important;
+    position: relative;
 }
 
 .tools-wrapper {
