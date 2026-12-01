@@ -31,9 +31,15 @@ menu: 首页
       <div class="metric-num tabular-nums">{{ site.posts | size }}</div>
       <div class="metric-label">精选文章</div>
     </a>
-    <a class="metric-cell" href="{{ site.url }}/wiki/" title="查看知识库">
-      <div class="metric-num tabular-nums">{{ site.wiki | size }}</div>
-      <div class="metric-label">Wiki 条目</div>
+    {% comment %}累计字数：与 _layouts/post.html 的单篇字数算法一致{% endcomment %}
+    {% assign total_words = 0 %}
+    {% for p in site.posts %}
+      {% assign post_words = p.content | strip_html | strip_newlines | remove: " " | size %}
+      {% assign total_words = total_words | plus: post_words %}
+    {% endfor %}
+    <a class="metric-cell" href="{{ site.url }}/archives/" title="全部文章累计字数">
+      <div class="metric-num tabular-nums">{% if total_words >= 10000 %}{{ total_words | divided_by: 10000.0 | round: 1 }}万{% else %}{{ total_words }}{% endif %}</div>
+      <div class="metric-label">累计字数</div>
     </a>
     <a class="metric-cell" href="{{ site.url }}/categories/" title="查看全部分类">
       <div class="metric-num tabular-nums">{{ site.categories | size }}</div>
