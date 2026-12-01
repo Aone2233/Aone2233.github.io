@@ -149,10 +149,6 @@ exclude:
     - docs/
     - preview_designs/
     - CODE_STYLE_OPTIONS.md
-    - DEPLOY_NOTES.md
-    - debug-copy-buttons.html
-    - test-copy-debug.html
-    - test-code-style.html
 plugins:
     - jekyll-github-metadata
     - rouge
