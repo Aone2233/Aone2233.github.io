@@ -25,9 +25,7 @@ package-lock.json
 # Other AI/Editor configuration
 .cursor/
 .idea/
-*~
 *.swp
 *.swo
-*~
 
 .worktrees/
