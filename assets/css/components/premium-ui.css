@@ -51,9 +51,9 @@ html[data-theme="dark"] {
 }
 
 body {
-  background-color: var(--bg) !important;
-  color: var(--text) !important;
-  font-family: var(--font-sans) !important;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -106,42 +106,42 @@ body {
    ========================================================================== */
 
 header.site-header {
-  position: sticky !important;
-  top: 0 !important;
-  background: rgba(255, 255, 255, 0.85) !important;
-  backdrop-filter: blur(20px) !important;
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px) !important;
   border-bottom: 1px solid var(--border) !important;
-  z-index: 900 !important;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border-radius: 0 !important;
-  width: 100% !important;
-  height: 64px !important;
+  z-index: 900;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  width: 100%;
+  height: 64px;
 }
 
 html[data-theme="dark"] header.site-header {
-  background: rgba(11, 13, 19, 0.85) !important;
+  background: rgba(11, 13, 19, 0.85);
 }
 
 .header-inner {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  height: 64px !important;
-  width: 100% !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  width: 100%;
 }
 
 .brand {
-  display: flex !important;
-  align-items: center !important;
-  gap: 10px !important;
-  text-decoration: none !important;
-  color: var(--text) !important;
-  font-weight: 700 !important;
-  font-size: 1.15rem !important;
-  letter-spacing: -0.3px !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.3px;
 }
 
 /* Radar Breathing Pulse Dot */
@@ -179,10 +179,10 @@ html[data-theme="dark"] header.site-header {
 
 nav.nav-links {
   display: flex !important;
-  align-items: center !important;
-  gap: 24px !important;
-  margin: 0 !important;
-  padding: 0 !important;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
   float: none !important;
 }
 
@@ -221,35 +221,35 @@ header.site-header .nav-links a.selected {
 
 header.site-header .nav-links a.active::after,
 header.site-header .nav-links a.selected::after {
-  content: '' !important;
-  position: absolute !important;
-  bottom: -2px !important;
-  left: 0 !important;
-  right: 0 !important;
-  height: 2px !important;
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
   background: var(--text) !important;
-  border-radius: 2px !important;
+  border-radius: 2px;
 }
 
 .header-actions {
-  display: flex !important;
-  align-items: center !important;
-  gap: 12px !important;
-  float: none !important;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  float: none;
 }
 
 /* Spotlight Trigger in Nav */
 .btn-search-trigger {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  background: var(--bg-subtle) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-subtle);
   border: 1px solid var(--border) !important;
-  border-radius: 20px !important;
-  padding: 5px 12px !important;
-  color: var(--text-muted) !important;
-  font-size: 0.82rem !important;
-  cursor: pointer !important;
+  border-radius: 20px;
+  padding: 5px 12px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  cursor: pointer;
   transition: all 0.2s var(--ease-spring) !important;
 }
 
@@ -276,17 +276,17 @@ header.site-header .nav-links a.selected::after {
   width: 54px;
   min-width: 54px;
   height: 28px;
-  padding: 0 !important;
-  background: rgba(0, 0, 0, 0.06) !important;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.06);
   border: 1px solid var(--border) !important;
-  border-radius: 999px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  cursor: pointer !important;
-  font-size: 0 !important;
-  overflow: hidden !important;
-  flex-shrink: 0 !important;
-  box-shadow: none !important;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: none;
   transition: all 0.25s ease !important;
 }
 
@@ -312,7 +312,7 @@ header.site-header .nav-links a.selected::after {
 }
 
 html[data-theme="dark"] .theme-toggle {
-  background: rgba(255, 255, 255, 0.08) !important;
+  background: rgba(255, 255, 255, 0.08);
   border-color: rgba(255, 255, 255, 0.14) !important;
 }
 
@@ -390,7 +390,7 @@ html[data-theme="dark"] .theme-toggle::after {
 .metric-cell {
   background: var(--surface);
   padding: 18px 22px;
-  text-decoration: none !important;
+  text-decoration: none;
   transition: background-color 0.2s ease;
 }
 
@@ -500,8 +500,8 @@ html[data-theme="dark"] .theme-toggle::after {
 }
 
 .post-title a {
-  color: var(--text) !important;
-  text-decoration: none !important;
+  color: var(--text);
+  text-decoration: none;
   transition: color 0.18s ease;
 }
 
@@ -541,32 +541,32 @@ html[data-theme="dark"] .theme-toggle::after {
 .widget-card {
   background: var(--surface) !important;
   border: 1px solid var(--border) !important;
-  border-radius: 14px !important;
-  padding: 22px !important;
-  box-shadow: var(--card-shadow) !important;
-  margin-bottom: 24px !important;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 24px;
 }
 
 .widget-title,
 .widget-card h3 {
-  font-size: 0.92rem !important;
-  font-weight: 700 !important;
-  margin-bottom: 14px !important;
-  color: var(--text) !important;
-  display: flex !important;
-  align-items: center !important;
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+  display: flex;
+  align-items: center;
   justify-content: space-between !important;
 }
 
 .widget-search-input {
-  width: 100% !important;
+  width: 100%;
   background: var(--bg-subtle) !important;
   border: 1px solid var(--border) !important;
   border-radius: 8px !important;
   padding: 9px 12px !important;
   color: var(--text) !important;
   font-size: 0.88rem !important;
-  outline: none !important;
+  outline: none;
 }
 
 .category-chips,
@@ -578,17 +578,17 @@ html[data-theme="dark"] .theme-toggle::after {
 
 .chip,
 .sidebar-categories-cloud a {
-  background: var(--bg-subtle) !important;
+  background: var(--bg-subtle);
   border: 1px solid var(--border) !important;
-  color: var(--text-secondary) !important;
-  padding: 5px 11px !important;
-  border-radius: 6px !important;
-  font-size: 0.82rem !important;
-  font-weight: 500 !important;
-  text-decoration: none !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
+  color: var(--text-secondary);
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   transition: all 0.18s var(--ease-spring) !important;
 }
 
@@ -615,7 +615,7 @@ html[data-theme="dark"] .theme-toggle::after {
   align-items: center;
   gap: 6px;
   color: var(--text-secondary);
-  text-decoration: none !important;
+  text-decoration: none;
   font-size: 0.88rem;
   font-weight: 600;
   margin-bottom: 24px;
@@ -688,7 +688,7 @@ html[data-theme="dark"] .theme-toggle::after {
 .article-content h3 {
   position: relative;
   scroll-margin-top: 80px;
-  color: var(--text) !important;
+  color: var(--text);
   font-weight: 700;
 }
 
@@ -698,7 +698,7 @@ html[data-theme="dark"] .theme-toggle::after {
   color: var(--accent);
   opacity: 0;
   transform: translateX(-4px);
-  text-decoration: none !important;
+  text-decoration: none;
   transition: all 0.2s var(--ease-spring);
 }
 
@@ -711,12 +711,12 @@ html[data-theme="dark"] .theme-toggle::after {
 
 .article-content blockquote {
   border-left: 3.5px solid var(--accent) !important;
-  padding: 12px 18px 12px 20px !important;
-  margin: 28px 0 !important;
-  color: var(--text-secondary) !important;
-  font-style: italic !important;
+  padding: 12px 18px 12px 20px;
+  margin: 28px 0;
+  color: var(--text-secondary);
+  font-style: italic;
   background: var(--bg-subtle) !important;
-  border-radius: 0 8px 8px 0 !important;
+  border-radius: 0 8px 8px 0;
 }
 
 /* Modern Tables */
@@ -750,9 +750,9 @@ html[data-theme="dark"] .theme-toggle::after {
 
 /* Dynamic Sliding Pill TOC */
 .toc-sticky-widget {
-  position: sticky !important;
-  top: 80px !important;
-  overflow: hidden !important;
+  position: sticky;
+  top: 80px;
+  overflow: hidden;
 }
 
 .toc-wrapper {
@@ -763,20 +763,20 @@ html[data-theme="dark"] .theme-toggle::after {
 }
 
 .post-directory {
-  width: 100% !important;
-  background: transparent !important;
-  border: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  box-shadow: none !important;
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
 }
 
 .post-directory dl,
 .post-directory ul,
 .post-directory ol {
-  list-style: none !important;
-  padding-left: 0 !important;
-  margin: 0 !important;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
 }
 
 /* 生成器（jquery.toc.js）实际输出的结构是：
@@ -790,19 +790,19 @@ html[data-theme="dark"] .theme-toggle::after {
 /* 生成器自带的「目录」标题与外层 widget 标题「目录导航」重复，隐藏 */
 .post-directory > p:first-child,
 .post-directory .toc-title {
-  display: none !important;
+  display: none;
 }
 
 .post-directory li.toc-item {
-  margin: 0 !important;
-  padding: 0 !important;
+  margin: 0;
+  padding: 0;
   line-height: 1.4;
   word-break: break-word;
 }
 
 /* 二级标题（章）：主层级 */
 .post-directory li.toc-level-2 {
-  margin-top: 10px !important;
+  margin-top: 10px;
 }
 
 .post-directory li.toc-level-2 > a {
@@ -813,19 +813,19 @@ html[data-theme="dark"] .theme-toggle::after {
 
 /* 三级标题（节）：次层级，缩进 */
 .post-directory li.toc-level-3 {
-  padding-left: 12px !important;
+  padding-left: 12px;
 }
 
 .post-directory li.toc-level-3 > a {
   font-size: 0.8rem;
-  color: var(--text-secondary) !important;
+  color: var(--text-secondary);
 }
 
 /* 四级及更深：更弱，再缩进 */
 .post-directory li.toc-level-4,
 .post-directory li.toc-level-5,
 .post-directory li.toc-level-6 {
-  padding-left: 24px !important;
+  padding-left: 24px;
 }
 
 .post-directory li.toc-level-4 > a,
@@ -858,8 +858,8 @@ html[data-theme="dark"] .theme-toggle::after {
    导致目录层级样式整段落空）。层级样式见上方 .toc-level-* 规则。*/
 
 .post-directory a {
-  color: var(--text-secondary) !important;
-  text-decoration: none !important;
+  color: var(--text-secondary);
+  text-decoration: none;
   transition: color 0.15s ease;
   display: inline-block;
   max-width: 100%;
@@ -1134,50 +1134,50 @@ pre:hover .btn-copy-code {
 
 /* Modern Minimalist Pagination */
 .pagination {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  margin: 40px 0 20px 0 !important;
-  padding: 0 !important;
-  width: 100% !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0 20px 0;
+  padding: 0;
+  width: 100%;
 }
 
 .pagination .btn-group {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-  background: transparent !important;
-  box-shadow: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  box-shadow: none;
 }
 
 .pagination .btn,
 .pagination .btn-outline,
 .pagination a.btn,
 .pagination button.btn {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  min-width: 36px !important;
-  height: 36px !important;
-  padding: 0 12px !important;
-  font-size: 0.88rem !important;
-  font-weight: 500 !important;
-  font-family: var(--font-sans) !important;
-  font-feature-settings: "tnum" 1 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
   border-radius: 8px !important;
-  text-decoration: none !important;
-  cursor: pointer !important;
+  text-decoration: none;
+  cursor: pointer;
   transition: all 0.2s var(--ease-spring) !important;
   margin: 0 !important;
-  float: none !important;
+  float: none;
 }
 
 /* Light Mode Pagination */
 html[data-theme="light"] .pagination .btn-outline {
-  background: var(--bg-subtle) !important;
-  border: 1px solid var(--border) !important;
-  color: var(--text-secondary) !important;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
 }
 
 html[data-theme="light"] .pagination a.btn-outline:hover {
@@ -1189,28 +1189,28 @@ html[data-theme="light"] .pagination a.btn-outline:hover {
 
 html[data-theme="light"] .pagination .btn-outline.active,
 html[data-theme="light"] .pagination a.active {
-  background: #1e293b !important;
-  border-color: #1e293b !important;
-  color: #ffffff !important;
-  font-weight: 600 !important;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15) !important;
+  background: #1e293b;
+  border-color: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
 }
 
 html[data-theme="light"] .pagination button[disabled],
 html[data-theme="light"] .pagination .btn[disabled] {
-  opacity: 0.4 !important;
-  cursor: not-allowed !important;
-  background: transparent !important;
-  border-color: var(--border) !important;
-  color: var(--text-muted) !important;
+  opacity: 0.4;
+  cursor: not-allowed;
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-muted);
 }
 
 /* Dark Mode Pagination (黑蓝高级科技质感) */
 html[data-theme="dark"] .pagination .btn-outline {
-  background: rgba(255, 255, 255, 0.04) !important;
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  color: #94a3b8 !important;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 html[data-theme="dark"] .pagination a.btn-outline:hover {
@@ -1223,20 +1223,20 @@ html[data-theme="dark"] .pagination a.btn-outline:hover {
 /* 黑蓝高亮主色：深邃蓝背景 + 亮蓝边框微光 */
 html[data-theme="dark"] .pagination .btn-outline.active,
 html[data-theme="dark"] .pagination a.active {
-  background: #1d4ed8 !important;
-  border-color: #3b82f6 !important;
-  color: #ffffff !important;
-  font-weight: 600 !important;
-  box-shadow: 0 0 14px rgba(37, 99, 235, 0.45) !important;
+  background: #1d4ed8;
+  border-color: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 0 14px rgba(37, 99, 235, 0.45);
 }
 
 html[data-theme="dark"] .pagination button[disabled],
 html[data-theme="dark"] .pagination .btn[disabled] {
-  opacity: 0.3 !important;
-  cursor: not-allowed !important;
-  background: transparent !important;
-  border-color: rgba(255, 255, 255, 0.05) !important;
-  color: #64748b !important;
+  opacity: 0.3;
+  cursor: not-allowed;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.05);
+  color: #64748b;
 }
 
 /* Mobile Responsiveness */
@@ -1251,6 +1251,6 @@ html[data-theme="dark"] .pagination .btn[disabled] {
     font-size: 1.8rem;
   }
   .keyboard-hint {
-    display: none !important;
+    display: none;
   }
 }

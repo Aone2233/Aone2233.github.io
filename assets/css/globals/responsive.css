@@ -40,7 +40,7 @@
   }
   .column,
   .one-third-column {
-    width: 100%!important;
+    width: 100%;
     float: none;
   }
   .home .banner .collection-head {
