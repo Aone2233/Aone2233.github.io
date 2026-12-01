@@ -423,19 +423,48 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.type = "button";
     btn.title = "复制代码";
 
+    function showResult(ok) {
+      var color = ok ? "#10b981" : "#ef4444";
+      btn.textContent = ok ? "✓ 已复制" : "复制失败";
+      btn.style.color = color;
+      btn.style.borderColor = color;
+      setTimeout(function () {
+        btn.textContent = "复制";
+        btn.style.color = "";
+        btn.style.borderColor = "";
+      }, 1800);
+    }
+
+    // 非安全上下文（http 本地预览、部分内嵌浏览器）没有 navigator.clipboard，
+    // 或写入被拒绝时，退回 execCommand('copy')。
+    function legacyCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
     btn.addEventListener("click", function () {
       var code = pre.querySelector("code") ? pre.querySelector("code").innerText : pre.innerText;
-      if (navigator.clipboard) {
+      if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(code).then(function () {
-          btn.textContent = "✓ 已复制";
-          btn.style.color = "#10b981";
-          btn.style.borderColor = "#10b981";
-          setTimeout(function () {
-            btn.textContent = "复制";
-            btn.style.color = "";
-            btn.style.borderColor = "";
-          }, 1800);
+          showResult(true);
+        }, function () {
+          showResult(legacyCopy(code));
         });
+      } else {
+        showResult(legacyCopy(code));
       }
     });
 

@@ -7,7 +7,7 @@
     "lint:md": "markdownlint-cli2 \"_posts/**/*.md\" \"pages/**/*.md\" \"_drafts/**/*.md\" \"docs/**/*.md\" \"*.md\" \"#node_modules\" \"#_site\"",
     "lint:md:all": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#_site\" \"#.git\"",
     "lint:md:fix": "npm run lint:md -- --fix",
-    "lint:md:changed": "git diff --name-only --diff-filter=ACMR HEAD -- '*.md' | xargs -r markdownlint-cli2",
+    "lint:md:changed": "{ git -c core.quotepath=off diff -z --name-only --diff-filter=ACMR HEAD -- '*.md'; git -c core.quotepath=off ls-files -z -o --exclude-standard -- '*.md'; } | xargs -0 -r markdownlint-cli2",
     "lint:md:post": "markdownlint-cli2 \"_posts/**/*.md\""
   },
   "devDependencies": {
